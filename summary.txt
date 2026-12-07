@@ -1,0 +1,29 @@
+OPERATING SYSTEMS PROJECT
+CPU SCHEDULING ALGORITHM COMPARISON
+
+Algorithms:
+1. SJF
+2. SRTF
+3. HRRN
+4. AARS
+
+Test Cases:
+1. Basic scheduling
+2. All processes arrive together
+3. Different arrival times
+4. Long and short processes
+5. CPU idle time
+
+Evaluation Metrics:
+1. Average Waiting Time
+2. Average Turnaround Time
+3. Average Response Time
+4. Process Switches
+5. Starvation Analysis
+
+AARS Aging Factor:
+0.1
+
+Results:
+To be filled after execution and validation.
+

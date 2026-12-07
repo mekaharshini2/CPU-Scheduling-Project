@@ -1,0 +1,37 @@
+
+TEST CASE 1: Basic scheduling
+4
+0 7
+1 4
+2 1
+3 4
+
+TEST CASE 2: All processes arrive together
+4
+0 8
+0 4
+0 2
+0 1
+
+TEST CASE 3: Different arrival times
+5
+0 10
+2 3
+4 6
+6 2
+8 4
+
+TEST CASE 4: Long and short processes
+5
+0 15
+1 2
+2 3
+3 1
+4 5
+
+TEST CASE 5: CPU idle time
+4
+2 5
+5 3
+10 2
+15 4

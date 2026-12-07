@@ -1,0 +1,91 @@
+====================================
+ CPU SCHEDULING COMPARISON PROJECT
+====================================
+Enter number of processes: 
+Enter Arrival Time and Burst Time for P1: 
+Enter Arrival Time and Burst Time for P2: 
+Enter Arrival Time and Burst Time for P3: 
+Enter Arrival Time and Burst Time for P4: 
+Enter Arrival Time and Burst Time for P5: 
+====================================
+SJF SCHEDULING
+====================================
+Gantt Chart:
+| P1 (0-10) | P4 (10-12) | P2 (12-15) | P5 (15-19) | P3 (19-25) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	0	10	10	10	0	0
+P2	2	3	15	13	10	10
+P3	4	6	25	21	15	15
+P4	6	2	12	6	4	4
+P5	8	4	19	11	7	7
+
+Average WT: 7.20
+Average TAT: 12.20
+Average RT: 7.20
+Process-to-process switches: 4
+
+====================================
+SRTF SCHEDULING
+====================================
+Gantt Chart:
+| P1 (0-2) | P2 (2-5) | P3 (5-6) | P4 (6-8) | P5 (8-12) | P3 (12-17) | P1 (17-25) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	0	10	25	25	15	0
+P2	2	3	5	3	0	0
+P3	4	6	17	13	7	1
+P4	6	2	8	2	0	0
+P5	8	4	12	4	0	0
+
+Average WT: 4.40
+Average TAT: 9.40
+Average RT: 0.20
+Process-to-process switches: 6
+
+====================================
+HRRN SCHEDULING
+====================================
+Gantt Chart:
+| P1 (0-10) | P2 (10-13) | P4 (13-15) | P3 (15-21) | P5 (21-25) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	0	10	10	10	0	0
+P2	2	3	13	11	8	8
+P3	4	6	21	17	11	11
+P4	6	2	15	9	7	7
+P5	8	4	25	17	13	13
+
+Average WT: 7.80
+Average TAT: 12.80
+Average RT: 7.80
+Process-to-process switches: 4
+
+====================================
+AARS SCHEDULING
+====================================
+Gantt Chart:
+| P1 (0-2) | P2 (2-5) | P1 (5-6) | P4 (6-8) | P1 (8-10) | P3 (10-11) | P1 (11-12) | P3 (12-13) | P1 (13-14) | P3 (14-15) | P1 (15-18) | P3 (18-21) | P5 (21-25) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	0	10	18	18	8	0
+P2	2	3	5	3	0	0
+P3	4	6	21	17	11	6
+P4	6	2	8	2	0	0
+P5	8	4	25	17	13	13
+
+Average WT: 6.40
+Average TAT: 11.40
+Average RT: 3.80
+Process-to-process switches: 12
+
+
+====================================
+ FINAL PERFORMANCE COMPARISON
+====================================
+
+Algorithm	AWT	ATAT	ART	Switches
+SJF		7.20	12.20	7.20	4
+SRTF		4.40	9.40	0.20	6
+HRRN		7.80	12.80	7.80	4
+AARS		6.40	11.40	3.80	12

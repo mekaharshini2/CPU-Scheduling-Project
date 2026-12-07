@@ -1,0 +1,60 @@
+
+========== results/optimized_comparison.txt ==========
+ FINAL PERFORMANCE COMPARISON
+====================================
+
+Algorithm	AWT	ATAT	ART	Switches
+SJF		5.25	9.25	5.25	3
+SRTF		3.25	7.25	0.75	5
+HRRN		5.25	9.25	5.25	3
+AARS		3.75	7.75	2.25	5
+
+========== results/optimized_test2_results.txt ==========
+ FINAL PERFORMANCE COMPARISON
+====================================
+
+Algorithm	AWT	ATAT	ART	Switches
+SJF		2.75	6.50	2.75	3
+SRTF		2.75	6.50	2.75	3
+HRRN		7.00	10.75	7.00	3
+AARS		2.75	6.50	2.75	3
+
+========== results/optimized_test3_results.txt ==========
+ FINAL PERFORMANCE COMPARISON
+====================================
+
+Algorithm	AWT	ATAT	ART	Switches
+SJF		7.20	12.20	7.20	4
+SRTF		4.40	9.40	0.20	6
+HRRN		7.80	12.80	7.80	4
+AARS		6.00	11.00	3.80	8
+
+========== results/optimized_test4_results.txt ==========
+ FINAL PERFORMANCE COMPARISON
+====================================
+
+Algorithm	AWT	ATAT	ART	Switches
+SJF		12.00	17.20	12.00	4
+SRTF		3.20	8.40	1.00	5
+HRRN		12.00	17.20	12.00	4
+AARS		3.40	8.60	1.20	6
+
+========== results/optimized_test5_results.txt ==========
+ FINAL PERFORMANCE COMPARISON
+====================================
+
+Algorithm	AWT	ATAT	ART	Switches
+SJF		0.50	4.00	0.50	3
+SRTF		0.50	4.00	0.50	3
+HRRN		0.50	4.00	0.50	3
+AARS		0.50	4.00	0.50	3
+
+========== results/optimized_test6_results.txt ==========
+ FINAL PERFORMANCE COMPARISON
+====================================
+
+Algorithm	AWT	ATAT	ART	Switches
+SJF		17.81	20.00	17.81	15
+SRTF		0.94	3.12	0.00	16
+HRRN		17.81	20.00	17.81	15
+AARS		0.94	3.12	0.00	16

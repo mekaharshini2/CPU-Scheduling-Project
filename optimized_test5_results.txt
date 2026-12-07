@@ -1,0 +1,86 @@
+====================================
+ CPU SCHEDULING COMPARISON PROJECT
+====================================
+Enter number of processes: 
+Enter Arrival Time and Burst Time for P1: 
+Enter Arrival Time and Burst Time for P2: 
+Enter Arrival Time and Burst Time for P3: 
+Enter Arrival Time and Burst Time for P4: 
+====================================
+SJF SCHEDULING
+====================================
+Gantt Chart:
+| IDLE (0-2) | P1 (2-7) | P2 (7-10) | P3 (10-12) | IDLE (12-15) | P4 (15-19) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	2	5	7	5	0	0
+P2	5	3	10	5	2	2
+P3	10	2	12	2	0	0
+P4	15	4	19	4	0	0
+
+Average WT: 0.50
+Average TAT: 4.00
+Average RT: 0.50
+Process-to-process switches: 3
+
+====================================
+SRTF SCHEDULING
+====================================
+Gantt Chart:
+| IDLE (0-2) | P1 (2-7) | P2 (7-10) | P3 (10-12) | IDLE (12-15) | P4 (15-19) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	2	5	7	5	0	0
+P2	5	3	10	5	2	2
+P3	10	2	12	2	0	0
+P4	15	4	19	4	0	0
+
+Average WT: 0.50
+Average TAT: 4.00
+Average RT: 0.50
+Process-to-process switches: 3
+
+====================================
+HRRN SCHEDULING
+====================================
+Gantt Chart:
+| IDLE (0-2) | P1 (2-7) | P2 (7-10) | P3 (10-12) | IDLE (12-15) | P4 (15-19) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	2	5	7	5	0	0
+P2	5	3	10	5	2	2
+P3	10	2	12	2	0	0
+P4	15	4	19	4	0	0
+
+Average WT: 0.50
+Average TAT: 4.00
+Average RT: 0.50
+Process-to-process switches: 3
+
+====================================
+AARS SCHEDULING
+====================================
+Gantt Chart:
+| IDLE (0-2) | P1 (2-7) | P2 (7-10) | P3 (10-12) | IDLE (12-15) | P4 (15-19) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	2	5	7	5	0	0
+P2	5	3	10	5	2	2
+P3	10	2	12	2	0	0
+P4	15	4	19	4	0	0
+
+Average WT: 0.50
+Average TAT: 4.00
+Average RT: 0.50
+Process-to-process switches: 3
+
+
+====================================
+ FINAL PERFORMANCE COMPARISON
+====================================
+
+Algorithm	AWT	ATAT	ART	Switches
+SJF		0.50	4.00	0.50	3
+SRTF		0.50	4.00	0.50	3
+HRRN		0.50	4.00	0.50	3
+AARS		0.50	4.00	0.50	3

@@ -1,0 +1,146 @@
+====================================
+ CPU SCHEDULING COMPARISON PROJECT
+====================================
+Enter number of processes: 
+Enter Arrival Time and Burst Time for P1: 
+Enter Arrival Time and Burst Time for P2: 
+Enter Arrival Time and Burst Time for P3: 
+Enter Arrival Time and Burst Time for P4: 
+Enter Arrival Time and Burst Time for P5: 
+Enter Arrival Time and Burst Time for P6: 
+Enter Arrival Time and Burst Time for P7: 
+Enter Arrival Time and Burst Time for P8: 
+Enter Arrival Time and Burst Time for P9: 
+Enter Arrival Time and Burst Time for P10: 
+Enter Arrival Time and Burst Time for P11: 
+Enter Arrival Time and Burst Time for P12: 
+Enter Arrival Time and Burst Time for P13: 
+Enter Arrival Time and Burst Time for P14: 
+Enter Arrival Time and Burst Time for P15: 
+Enter Arrival Time and Burst Time for P16: 
+====================================
+SJF SCHEDULING
+====================================
+Gantt Chart:
+| P1 (0-20) | P2 (20-21) | P3 (21-22) | P4 (22-23) | P5 (23-24) | P6 (24-25) | P7 (25-26) | P8 (26-27) | P9 (27-28) | P10 (28-29) | P11 (29-30) | P12 (30-31) | P13 (31-32) | P14 (32-33) | P15 (33-34) | P16 (34-35) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	0	20	20	20	0	0
+P2	1	1	21	20	19	19
+P3	2	1	22	20	19	19
+P4	3	1	23	20	19	19
+P5	4	1	24	20	19	19
+P6	5	1	25	20	19	19
+P7	6	1	26	20	19	19
+P8	7	1	27	20	19	19
+P9	8	1	28	20	19	19
+P10	9	1	29	20	19	19
+P11	10	1	30	20	19	19
+P12	11	1	31	20	19	19
+P13	12	1	32	20	19	19
+P14	13	1	33	20	19	19
+P15	14	1	34	20	19	19
+P16	15	1	35	20	19	19
+
+Average WT: 17.81
+Average TAT: 20.00
+Average RT: 17.81
+Process-to-process switches: 15
+
+====================================
+SRTF SCHEDULING
+====================================
+Gantt Chart:
+| P1 (0-1) | P2 (1-2) | P3 (2-3) | P4 (3-4) | P5 (4-5) | P6 (5-6) | P7 (6-7) | P8 (7-8) | P9 (8-9) | P10 (9-10) | P11 (10-11) | P12 (11-12) | P13 (12-13) | P14 (13-14) | P15 (14-15) | P16 (15-16) | P1 (16-35) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	0	20	35	35	15	0
+P2	1	1	2	1	0	0
+P3	2	1	3	1	0	0
+P4	3	1	4	1	0	0
+P5	4	1	5	1	0	0
+P6	5	1	6	1	0	0
+P7	6	1	7	1	0	0
+P8	7	1	8	1	0	0
+P9	8	1	9	1	0	0
+P10	9	1	10	1	0	0
+P11	10	1	11	1	0	0
+P12	11	1	12	1	0	0
+P13	12	1	13	1	0	0
+P14	13	1	14	1	0	0
+P15	14	1	15	1	0	0
+P16	15	1	16	1	0	0
+
+Average WT: 0.94
+Average TAT: 3.12
+Average RT: 0.00
+Process-to-process switches: 16
+
+====================================
+HRRN SCHEDULING
+====================================
+Gantt Chart:
+| P1 (0-20) | P2 (20-21) | P3 (21-22) | P4 (22-23) | P5 (23-24) | P6 (24-25) | P7 (25-26) | P8 (26-27) | P9 (27-28) | P10 (28-29) | P11 (29-30) | P12 (30-31) | P13 (31-32) | P14 (32-33) | P15 (33-34) | P16 (34-35) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	0	20	20	20	0	0
+P2	1	1	21	20	19	19
+P3	2	1	22	20	19	19
+P4	3	1	23	20	19	19
+P5	4	1	24	20	19	19
+P6	5	1	25	20	19	19
+P7	6	1	26	20	19	19
+P8	7	1	27	20	19	19
+P9	8	1	28	20	19	19
+P10	9	1	29	20	19	19
+P11	10	1	30	20	19	19
+P12	11	1	31	20	19	19
+P13	12	1	32	20	19	19
+P14	13	1	33	20	19	19
+P15	14	1	34	20	19	19
+P16	15	1	35	20	19	19
+
+Average WT: 17.81
+Average TAT: 20.00
+Average RT: 17.81
+Process-to-process switches: 15
+
+====================================
+AARS SCHEDULING
+====================================
+Gantt Chart:
+| P1 (0-1) | P2 (1-2) | P3 (2-3) | P4 (3-4) | P5 (4-5) | P6 (5-6) | P7 (6-7) | P8 (7-8) | P9 (8-9) | P10 (9-10) | P11 (10-11) | P12 (11-12) | P13 (12-13) | P14 (13-14) | P15 (14-15) | P16 (15-16) | P1 (16-35) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	0	20	35	35	15	0
+P2	1	1	2	1	0	0
+P3	2	1	3	1	0	0
+P4	3	1	4	1	0	0
+P5	4	1	5	1	0	0
+P6	5	1	6	1	0	0
+P7	6	1	7	1	0	0
+P8	7	1	8	1	0	0
+P9	8	1	9	1	0	0
+P10	9	1	10	1	0	0
+P11	10	1	11	1	0	0
+P12	11	1	12	1	0	0
+P13	12	1	13	1	0	0
+P14	13	1	14	1	0	0
+P15	14	1	15	1	0	0
+P16	15	1	16	1	0	0
+
+Average WT: 0.94
+Average TAT: 3.12
+Average RT: 0.00
+Process-to-process switches: 16
+
+
+====================================
+ FINAL PERFORMANCE COMPARISON
+====================================
+
+Algorithm	AWT	ATAT	ART	Switches
+SJF		17.81	20.00	17.81	15
+SRTF		0.94	3.12	0.00	16
+HRRN		17.81	20.00	17.81	15
+AARS		0.94	3.12	0.00	16

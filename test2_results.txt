@@ -1,0 +1,86 @@
+====================================
+ CPU SCHEDULING COMPARISON PROJECT
+====================================
+Enter number of processes: 
+Enter Arrival Time and Burst Time for P1: 
+Enter Arrival Time and Burst Time for P2: 
+Enter Arrival Time and Burst Time for P3: 
+Enter Arrival Time and Burst Time for P4: 
+====================================
+SJF SCHEDULING
+====================================
+Gantt Chart:
+| P4 (0-1) | P3 (1-3) | P2 (3-7) | P1 (7-15) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	0	8	15	15	7	7
+P2	0	4	7	7	3	3
+P3	0	2	3	3	1	1
+P4	0	1	1	1	0	0
+
+Average WT: 2.75
+Average TAT: 6.50
+Average RT: 2.75
+Process-to-process switches: 3
+
+====================================
+SRTF SCHEDULING
+====================================
+Gantt Chart:
+| P4 (0-1) | P3 (1-3) | P2 (3-7) | P1 (7-15) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	0	8	15	15	7	7
+P2	0	4	7	7	3	3
+P3	0	2	3	3	1	1
+P4	0	1	1	1	0	0
+
+Average WT: 2.75
+Average TAT: 6.50
+Average RT: 2.75
+Process-to-process switches: 3
+
+====================================
+HRRN SCHEDULING
+====================================
+Gantt Chart:
+| P1 (0-8) | P4 (8-9) | P3 (9-11) | P2 (11-15) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	0	8	8	8	0	0
+P2	0	4	15	15	11	11
+P3	0	2	11	11	9	9
+P4	0	1	9	9	8	8
+
+Average WT: 7.00
+Average TAT: 10.75
+Average RT: 7.00
+Process-to-process switches: 3
+
+====================================
+AARS SCHEDULING
+====================================
+Gantt Chart:
+| P4 (0-1) | P3 (1-3) | P2 (3-7) | P1 (7-15) |
+
+PID	AT	BT	CT	TAT	WT	RT
+P1	0	8	15	15	7	7
+P2	0	4	7	7	3	3
+P3	0	2	3	3	1	1
+P4	0	1	1	1	0	0
+
+Average WT: 2.75
+Average TAT: 6.50
+Average RT: 2.75
+Process-to-process switches: 3
+
+
+====================================
+ FINAL PERFORMANCE COMPARISON
+====================================
+
+Algorithm	AWT	ATAT	ART	Switches
+SJF		2.75	6.50	2.75	3
+SRTF		2.75	6.50	2.75	3
+HRRN		7.00	10.75	7.00	3
+AARS		2.75	6.50	2.75	3
